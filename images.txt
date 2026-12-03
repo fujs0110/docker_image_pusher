@@ -33,6 +33,5 @@
 #rabbitmq:3.8.33-management
 #redis:6.2.19
 #mongo:4.4.30-focal
-openeuler/openeuler:22.03-lts-sp2
-openeuler/openeuler:22.03-lts-sp4
-openeuler/openeuler:24.03-lts-sp4
+eclipse-temurin:17.0.21.1_2-jre-noble
+eclipse-temurin:17.0.21.1_2-jdk-noble
